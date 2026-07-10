@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap");
+
+body {
+  background: linear-gradient(to bottom, #eaf7ff, #fff8ed, #dcead7);
+  min-height: 100vh;
+  font-family: "Quicksand", sans-serif;
+}
+
+.navbar {
+  background: #4e7f52 !important;
+}
+
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.nav-link {
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffe8a3 !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand {
+  font-family: "Cormorant Garamond", serif;
+}
+
+.hero {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.hero h1 {
+  color: #35623f;
+  font-weight: 700;
+}
+
+.hero p {
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.card {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.3s;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  color: #35623f;
+  font-weight: bold;
+}
+
+.card-text {
+  color: #555;
+}
+
+footer {
+  background: #4e7f52 !important;
+}
+
+footer small {
+  letter-spacing: 1px;
+}
+
+.btn-success {
+  border-radius: 30px;
+  padding: 10px 25px;
+}
+
+img {
+  border-radius: 15px;
+}
